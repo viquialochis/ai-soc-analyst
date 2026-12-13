@@ -1,0 +1,11 @@
+Dec 11 03:14:10 web01 sshd[2100]: Failed password for root from 203.0.113.45 port 50000 ssh2
+Dec 11 03:14:13 web01 sshd[2101]: Failed password for admin from 203.0.113.45 port 50001 ssh2
+Dec 11 03:14:16 web01 sshd[2102]: Failed password for ubuntu from 203.0.113.45 port 50002 ssh2
+Dec 11 03:14:19 web01 sshd[2103]: Failed password for invalid user test from 203.0.113.45 port 50003 ssh2
+Dec 11 03:14:22 web01 sshd[2104]: Failed password for invalid user oracle from 203.0.113.45 port 50004 ssh2
+Dec 11 03:14:25 web01 sshd[2105]: Failed password for postgres from 203.0.113.45 port 50005 ssh2
+Dec 11 03:14:28 web01 sshd[2106]: Failed password for deploy from 203.0.113.45 port 50006 ssh2
+Dec 11 03:14:31 web01 sshd[2107]: Failed password for root from 203.0.113.45 port 50007 ssh2
+Dec 11 03:14:52 web01 sshd[2120]: Accepted password for deploy from 203.0.113.45 port 50123 ssh2
+Dec 11 08:30:01 web01 sshd[2200]: Accepted publickey for alice from 192.0.2.10 port 40222 ssh2
+Dec 11 09:02:11 web01 sshd[2210]: Failed password for bob from 192.0.2.11 port 40301 ssh2
